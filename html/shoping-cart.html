@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoping Cart</title>
+    <link rel="stylesheet" href="../src/output.css" />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="border-b border-gray-400 flex w-full justify-between items-center pl-[150px] pr-[150px] h-[80px] bg-white fixed top-0 z-2"
+      >
+        <div class="logo">
+          <svg
+            width="66"
+            height="23"
+            viewBox="0 0 66 23"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M14.1826 16.08C13.1266 17.352 8.016 17.5 6.096 17.5C2.304 17.5 0 15.052 0 11.5C0 7.972 2.328 5.524 6.096 5.524C7.92 5.524 13.1746 6.72 14.2306 7.992L8.832 9.484C8.064 8.644 7.224 8.308 6.096 8.308C4.488 8.308 3.096 9.604 3.096 11.5C3.096 13.564 4.392 14.716 6.096 14.716C7.104 14.716 8.256 14.332 8.88 13.54L14.1826 16.08Z"
+              fill="black"
+            />
+            <path
+              d="M28.8035 6.312L21.8195 22.872H18.3875L20.6195 17.712L15.7955 6.312H19.2035L21.6035 12.408L22.2995 14.592L22.9715 12.408L25.3715 6.312H28.8035Z"
+              fill="black"
+            />
+            <path
+              d="M36.6494 8.856C34.9214 8.856 33.6734 10.176 33.6734 11.976C33.6734 13.752 34.9214 15.072 36.6494 15.072C38.3294 15.072 39.4814 13.824 39.4814 11.976C39.4814 10.104 38.3294 8.856 36.6494 8.856ZM30.6734 17.592V0H33.7214V6.264L33.6734 7.08C34.1774 6.408 35.7134 6.024 36.7694 6.024C40.5374 6.024 42.6495 8.784 42.6495 11.976C42.6495 15.576 40.4894 17.904 36.7694 17.904C35.8574 17.904 34.3934 17.472 33.7934 16.752L33.8174 17.4V17.592H30.6734Z"
+              fill="black"
+            />
+            <path
+              d="M55.3377 16.152C54.4497 17.304 52.4098 18 50.6578 18C46.8418 18 44.7058 15.384 44.7058 12C44.7058 8.544 46.8178 6.024 50.5378 6.024C54.2338 6.024 56.3457 8.544 56.3457 12C56.3457 12.384 56.3457 12.624 56.3217 12.96H47.8258C47.9938 14.376 49.0498 15.264 50.6578 15.264C51.8098 15.264 52.8897 14.88 53.5617 14.136L55.3377 16.152ZM47.8738 10.896H53.1537C53.0097 9.624 51.9538 8.76 50.5378 8.76C49.1218 8.76 47.9938 9.624 47.8738 10.896Z"
+              fill="black"
+            />
+            <path
+              d="M64.7516 9.144C64.1276 8.928 63.5756 8.856 62.9276 8.856C62.4956 8.856 62.1356 8.88 61.7996 9.024V17.592H58.7036V6.816C59.6396 6.336 61.2476 6 62.8076 6C63.4796 6 64.6796 6.072 65.3996 6.336L64.7516 9.144Z"
+              fill="black"
+            />
+          </svg>
+        </div>
+        <div class="search flex items-center  gap-3 bg-gray-100 rounded-xl px-4 py-3 w-full max-w-md">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20 20L16.2223 16.2156M18.3158 11.1579C18.3158 13.0563 17.5617 14.8769 16.2193 16.2193C14.8769 17.5617 13.0563 18.3158 11.1579 18.3158C9.2595 18.3158 7.43886 17.5617 6.0965 16.2193C4.75413 14.8769 4 13.0563 4 11.1579C4 9.2595 4.75413 7.43886 6.0965 6.0965C7.43886 4.75413 9.2595 4 11.1579 4C13.0563 4 14.8769 4.75413 16.2193 6.0965C17.5617 7.43886 18.3158 9.2595 18.3158 11.1579V11.1579Z"
+              stroke="#989898"
+              stroke-width="1.5"
+              stroke-linecap="round"
+            />
+          </svg>
+
+          <input
+          class="bg-transparent border-none focus:ring-0 text-gray-600 placeholder-gray-400 text-lg w-full outline-none"
+           
+            type="text"
+            name="search"
+            id=""
+            placeholder="Search"
+          />
+        </div>
+        <div class="menu flex gap-[35px] items-center">
+          <a href="./index.html">Home</a>
+          <a class="text-gray-400" href="">About</a>
+          <a class="text-gray-400" href="">Contact Us</a>
+          <a class="text-gray-400" href="">Blog</a>
+        </div>
+        <div class="icon-gp flex gap-[25px]">
+          <div>
+            <svg
+              width="22"
+              height="20"
+              viewBox="0 0 22 20"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M5.75 0.75C2.989 0.75 0.75 2.966 0.75 5.7C0.75 7.907 1.625 13.145 10.238 18.44C10.3923 18.5339 10.5694 18.5835 10.75 18.5835C10.9306 18.5835 11.1077 18.5339 11.262 18.44C19.875 13.145 20.75 7.907 20.75 5.7C20.75 2.966 18.511 0.75 15.75 0.75C12.989 0.75 10.75 3.75 10.75 3.75C10.75 3.75 8.511 0.75 5.75 0.75Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div>
+            <svg
+              width="27"
+              height="24"
+              viewBox="0 0 27 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M0.75 0.75H4.75L7.75 17.75H23.75M7.75 12.4167H23.34C23.4556 12.4167 23.5677 12.3767 23.6572 12.3035C23.7466 12.2302 23.8079 12.1282 23.8306 12.0148L25.6306 3.01479C25.6451 2.94222 25.6434 2.86733 25.6255 2.79552C25.6075 2.72372 25.5739 2.65679 25.5269 2.59956C25.48 2.54234 25.4209 2.49625 25.354 2.46462C25.2871 2.43299 25.214 2.41662 25.14 2.41667H5.75M9.75 21.75C9.75 22.3023 9.30228 22.75 8.75 22.75C8.19772 22.75 7.75 22.3023 7.75 21.75C7.75 21.1977 8.19772 20.75 8.75 20.75C9.30228 20.75 9.75 21.1977 9.75 21.75ZM23.75 21.75C23.75 22.3023 23.3023 22.75 22.75 22.75C22.1977 22.75 21.75 22.3023 21.75 21.75C21.75 21.1977 22.1977 20.75 22.75 20.75C23.3023 20.75 23.75 21.1977 23.75 21.75Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div>
+            <svg
+              width="19"
+              height="24"
+              viewBox="0 0 19 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M17.75 22.75V20.0833C17.75 18.6688 17.2724 17.3123 16.4222 16.3121C15.5721 15.3119 14.419 14.75 13.2167 14.75H5.28333C4.08102 14.75 2.92795 15.3119 2.07778 16.3121C1.22762 17.3123 0.75 18.6688 0.75 20.0833V22.75M14.75 5.25C14.75 7.73528 12.7353 9.75 10.25 9.75C7.76472 9.75 5.75 7.73528 5.75 5.25C5.75 2.76472 7.76472 0.75 10.25 0.75C12.7353 0.75 14.75 2.76472 14.75 5.25Z"
+                stroke="black"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- section1 -->
+      <section class="px-[150px] py-[150px] flex gap-[38px]">
+        <div class="w-[536px] h-[540px]">
+          <p class="text-[20px] font-bold">Shopping Cart</p>
+          <!-- card -->
+          <div class="flex pt-15 border-b border-gray-400 pb-8 gap-4">
+            <img width="100px" src="../images/iph14purple.png" alt="" />
+            <div class="flex flex-col w-[191px] justify-between">
+              <p>Apple iPhone 14 Pro Max 128Gb Deep Purple</p>
+              <p class="text-[14px]">#25139526913984</p>
+            </div>
+            <div class="flex items-center gap-5">
+              <div class="flex gap-6 items-center">
+                <button>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M16 12L8 12"
+                      stroke="black"
+                      stroke-width="1.2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="border border-gray-300 px-[10px] py-[5px] rounded-md"
+                >
+                  1
+                </button>
+                <button>+</button>
+              </div>
+              <p>$1399</p>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M18 6L6 18"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M6 6L18 18"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <div class="flex pt-15 border-b border-gray-400 pb-8 gap-4">
+            <img width="100px" src="../images/phoneheader.png" alt="" />
+            <div class="flex flex-col w-[191px] justify-evenly">
+              <p>AirPods Max Silver</p>
+              <p class="text-[14px]">#53459358345</p>
+            </div>
+            <div class="flex items-center gap-5">
+              <div class="flex gap-6 items-center">
+                <button>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M16 12L8 12"
+                      stroke="black"
+                      stroke-width="1.2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="border border-gray-300 px-[10px] py-[5px] rounded-md"
+                >
+                  1
+                </button>
+                <button>+</button>
+              </div>
+              <p>$549</p>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M18 6L6 18"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M6 6L18 18"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <div class="flex pt-15 pb-8 gap-4">
+            <img width="100px" src="../images/applewatch.png" alt="" />
+            <div class="flex flex-col w-[191px] justify-between">
+              <p>Apple Watch Series 9 GPS 41mm Starlight Aluminium</p>
+              <p class="text-[14px]">#63632324</p>
+            </div>
+            <div class="flex items-center gap-5">
+              <div class="flex gap-6 items-center">
+                <button>
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M16 12L8 12"
+                      stroke="black"
+                      stroke-width="1.2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </button>
+                <button
+                  class="border border-gray-300 px-[10px] py-[5px] rounded-md"
+                >
+                  1
+                </button>
+                <button>+</button>
+              </div>
+              <p>$399</p>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M18 6L6 18"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M6 6L18 18"
+                  stroke="black"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="border border-gray-100 rounded-md h-[656px] w-[536px] p-[45px]">
+          <p class="text-[18px] font-bold">Order Summary</p>
+          <div class="pt-5">
+            <label class="text-[13px] text-[#545454]" for=""
+              >Discount code / Promo code</label
+            >
+            <br />
+            <input
+              class="py-[10px] px-[15px] w-full border border-gray-300 rounded-lg"
+              placeholder="Code"
+              type="text"
+              name=""
+              id=""
+            />
+          </div>
+
+          <div class="pt-5 relative">
+            <label class="text-[13px] text-[#545454]" for=""
+              >Your bonus card number</label
+            >
+            <br />
+            <div class="absolute top-14.5 left-90">
+              <button
+                class="border border-black text-[12px] px-[15px] py-[5px] rounded-lg"
+              >
+                Apply
+              </button>
+            </div>
+            <input
+              class="py-[15px] px-[15px] w-full border border-gray-300 rounded-lg"
+              placeholder="Enter Card Number"
+              type="text"
+              name=""
+              id=""
+            />
+          </div>
+          <div class="flex justify-between mt-8 items-center">
+            <p>Subtotal</p>
+            <p>$2347</p>
+          </div>
+
+           <div class="flex justify-between mt-5 items-center">
+            <p class="text-[#545454]">Estimated Tax</p>
+            <p>$50</p>
+          </div>
+
+           <div class="flex justify-between mt-5 items-center">
+            <p class="text-[#545454]">Estimated shipping & Handling</p>
+            <p>$29</p>
+          </div>
+
+           <div class="flex justify-between mt-7 items-center">
+            <p>Total</p>
+            <p>$2426</p>
+          </div>
+           <button
+              type="button"
+              class="bg-black mt-25 text-white border px-13 py-3.5 rounded-[8px] w-full"
+            >
+              <a href="./step1.html">Checkout</a>
+            </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="flex flex-col px-37.5 py-25 bg-black text-white">
+      <div class="flex justify-between">
+        <div class="flex flex-col w-100">
+          <!-- logo -->
+          <svg
+            width="66"
+            height="23"
+            viewBox="0 0 66 23"
+            fill="currentcolor"
+            class="text-white"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M14.1826 16.08C13.1266 17.352 8.016 17.5 6.096 17.5C2.304 17.5 0 15.052 0 11.5C0 7.972 2.328 5.524 6.096 5.524C7.92 5.524 13.1746 6.72 14.2306 7.992L8.832 9.484C8.064 8.644 7.224 8.308 6.096 8.308C4.488 8.308 3.096 9.604 3.096 11.5C3.096 13.564 4.392 14.716 6.096 14.716C7.104 14.716 8.256 14.332 8.88 13.54L14.1826 16.08Z"
+              fill="currentcolor"
+            />
+            <path
+              d="M28.8035 6.312L21.8195 22.872H18.3875L20.6195 17.712L15.7955 6.312H19.2035L21.6035 12.408L22.2995 14.592L22.9715 12.408L25.3715 6.312H28.8035Z"
+              fill="currentcolor"
+            />
+            <path
+              d="M36.6494 8.856C34.9214 8.856 33.6734 10.176 33.6734 11.976C33.6734 13.752 34.9214 15.072 36.6494 15.072C38.3294 15.072 39.4814 13.824 39.4814 11.976C39.4814 10.104 38.3294 8.856 36.6494 8.856ZM30.6734 17.592V0H33.7214V6.264L33.6734 7.08C34.1774 6.408 35.7134 6.024 36.7694 6.024C40.5374 6.024 42.6495 8.784 42.6495 11.976C42.6495 15.576 40.4894 17.904 36.7694 17.904C35.8574 17.904 34.3934 17.472 33.7934 16.752L33.8174 17.4V17.592H30.6734Z"
+              fill="currentcolor"
+            />
+            <path
+              d="M55.3377 16.152C54.4497 17.304 52.4098 18 50.6578 18C46.8418 18 44.7058 15.384 44.7058 12C44.7058 8.544 46.8178 6.024 50.5378 6.024C54.2338 6.024 56.3457 8.544 56.3457 12C56.3457 12.384 56.3457 12.624 56.3217 12.96H47.8258C47.9938 14.376 49.0498 15.264 50.6578 15.264C51.8098 15.264 52.8897 14.88 53.5617 14.136L55.3377 16.152ZM47.8738 10.896H53.1537C53.0097 9.624 51.9538 8.76 50.5378 8.76C49.1218 8.76 47.9938 9.624 47.8738 10.896Z"
+              fill="currentcolor"
+            />
+            <path
+              d="M64.7516 9.144C64.1276 8.928 63.5756 8.856 62.9276 8.856C62.4956 8.856 62.1356 8.88 61.7996 9.024V17.592H58.7036V6.816C59.6396 6.336 61.2476 6 62.8076 6C63.4796 6 64.6796 6.072 65.3996 6.336L64.7516 9.144Z"
+              fill="currentcolor"
+            />
+          </svg>
+          <p class="pt-10">
+            We are a residential interior design firm located in Portland. Our
+            boutique-studio offers more than
+          </p>
+        </div>
+        <div class="flex flex-col">
+          <span class="text-[20px] font-bold">Services</span>
+          <a class="mt-5" href="">Bonus program</a>
+          <a class="pt-3">Gift cards</a>
+          <a class="pt-3" href="">Credit and payment</a>
+          <a class="pt-3" href="">Service contracts</a>
+          <a class="pt-3" href="">Non-cash account</a>
+          <a class="pt-3" href="">Payment</a>
+        </div>
+        <div class="flex flex-col">
+          <span class="text-[20px] font-bold">Assistance to the buyer</span>
+          <a class="mt-5" href="">Find an order</a>
+          <a class="pt-3">Terms of delivery</a>
+          <a class="pt-3" href="">Exchange and return of goods</a>
+          <a class="pt-3" href="">Guarantee</a>
+          <a class="pt-3" href="">Frequently asked questions</a>
+          <a class="pt-3" href="">Terms of use of the site</a>
+        </div>
+      </div>
+      <div class="flex gap-15">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 16 16"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M16 2.91193C15.4121 3.17965 14.7791 3.3607 14.1152 3.4416C14.7932 3.02556 15.3135 2.36588 15.5586 1.58004C14.9238 1.96525 14.2222 2.2455 13.4728 2.39573C12.8755 1.74183 12.0218 1.3335 11.0771 1.3335C9.26548 1.3335 7.79574 2.84066 7.79574 4.69933C7.79574 4.9632 7.82391 5.21938 7.88026 5.46592C5.15208 5.32531 2.73381 3.98668 1.11381 1.94792C0.831132 2.44677 0.669596 3.02556 0.669596 3.64191C0.669596 4.80912 1.24905 5.83958 2.12995 6.4434C1.59277 6.42703 1.08563 6.27391 0.642365 6.02352V6.06493C0.642365 7.69632 1.77402 9.0571 3.27663 9.36527C3.00147 9.44424 2.71128 9.48373 2.41169 9.48373C2.20039 9.48373 1.99378 9.46351 1.79374 9.42402C2.21166 10.7607 3.42313 11.7344 4.86001 11.7604C3.7368 12.6637 2.32059 13.202 0.783234 13.202C0.518398 13.202 0.256383 13.1866 0 13.1558C1.45284 14.1092 3.17896 14.6668 5.03187 14.6668C11.0705 14.6668 14.3715 9.53862 14.3715 5.09033C14.3715 4.94394 14.3687 4.79756 14.3631 4.65407C15.0045 4.17929 15.5614 3.58702 16 2.91193Z"
+            fill="white"
+          />
+        </svg>
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 16 16"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M8.84757 3.81794C8.84757 3.98169 8.84757 4.51541 8.84757 5.27366H11.4546L11.1719 7.59763H8.84757C8.84757 11.1816 8.84757 15.9843 8.84757 15.9843H5.76238C5.76238 15.9843 5.76238 11.2452 5.76238 7.59763H4.15479V5.27366H5.76238C5.76238 4.35204 5.76238 3.69669 5.76238 3.51422C5.76238 2.64485 5.69688 2.23235 6.06629 1.55866C6.43588 0.885005 7.47838 -0.00543266 9.28147 0.0160048C11.085 0.0382236 11.8452 0.211724 11.8452 0.211724L11.4546 2.6885C11.4546 2.6885 10.3029 2.38441 9.73763 2.49279C9.1731 2.60119 8.84757 2.94894 8.84757 3.81794Z"
+            fill="white"
+          />
+        </svg>
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 16 16"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M11.8836 3.358C11.2243 2.59144 10.8788 1.60104 10.9063 0.592723L8.4425 0.533203C8.4425 0.533203 8.4425 0.638323 8.4425 0.780083V10.6602C8.4769 13.786 3.53834 13.7102 3.92906 10.2551C4.16794 8.88136 5.6441 8.03592 6.95578 8.51384V5.99992C4.1001 5.50264 1.39386 7.7756 1.42234 10.6713C1.67194 16.9513 10.6793 16.9521 10.9292 10.6713C10.8663 10.4465 10.9015 6.26152 10.8926 5.90856C12.0129 6.60568 13.3164 6.95416 14.6366 6.90952V4.3132C13.4161 4.3132 12.4847 3.98872 11.8836 3.358Z"
+            fill="white"
+          />
+        </svg>
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 16 16"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <g clip-path="url(#clip0_2615_1692)">
+            <path
+              d="M7.99992 14.6666C6.57042 14.6666 5.54174 14.6659 4.73972 14.5881C3.94689 14.5112 3.43972 14.3636 3.03497 14.1092C2.57237 13.8186 2.1812 13.4274 1.89052 12.9649C1.63628 12.5601 1.4885 12.0529 1.41174 11.2601C1.33396 10.4581 1.33325 9.42941 1.33325 7.99992C1.33325 6.57042 1.33396 5.54174 1.41174 4.73972C1.4885 3.94689 1.63628 3.43972 1.89052 3.03497C2.18119 2.57236 2.57236 2.18119 3.03497 1.89052C3.43972 1.63628 3.94689 1.4885 4.73972 1.41174C5.54164 1.33396 6.57032 1.33325 7.99992 1.33325C9.42941 1.33325 10.4581 1.33396 11.2601 1.41174C12.0529 1.4885 12.5601 1.63628 12.9649 1.89052C13.4274 2.1812 13.8186 2.57237 14.1092 3.03497C14.3636 3.43972 14.5112 3.94689 14.5881 4.73972C14.6659 5.54174 14.6666 6.57042 14.6666 7.99992C14.6666 9.42941 14.6659 10.4581 14.5881 11.2601C14.5112 12.0529 14.3636 12.5601 14.1092 12.9649C13.8186 13.4274 13.4274 13.8186 12.9649 14.1092C12.5601 14.3636 12.0529 14.5112 11.2601 14.5881C10.4581 14.6659 9.42941 14.6666 7.99992 14.6666Z"
+              fill="white"
+              stroke="white"
+              stroke-width="2"
+            />
+            <path
+              d="M7.99992 11.3333C9.47268 11.3333 10.6666 10.1394 10.6666 8.66667C10.6666 7.19391 9.47268 6 7.99992 6C6.52716 6 5.33325 7.19391 5.33325 8.66667C5.33325 10.1394 6.52716 11.3333 7.99992 11.3333Z"
+              fill="white"
+              stroke="black"
+              stroke-width="2"
+            />
+            <path
+              d="M11.25 5.5C11.6642 5.5 12 5.16421 12 4.75C12 4.33579 11.6642 4 11.25 4C10.8358 4 10.5 4.33579 10.5 4.75C10.5 5.16421 10.8358 5.5 11.25 5.5Z"
+              fill="black"
+            />
+          </g>
+          <defs>
+            <clipPath id="clip0_2615_1692">
+              <rect width="16" height="16" fill="white" />
+            </clipPath>
+          </defs>
+        </svg>
+      </div>
+    </footer>
+  </body>
+</html>
